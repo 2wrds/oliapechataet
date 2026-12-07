@@ -1,12 +1,19 @@
+import heroImage from '../assets/images/hero_workshop_objects_1796647483204.jpg';
+import workshopImage from '../assets/images/workshop_studio_process_1796647483929.jpg';
+import dualsenseImage from '../assets/images/product_dualsense_stand_1796647483984.jpg';
+import organizerImage from '../assets/images/product_desk_organizer_1796647484797.jpg';
+import vaseImage from '../assets/images/product_sculptural_vase_1796647484802.jpg';
+import figurineImage from '../assets/images/product_custom_figurine_1796647484720.jpg';
+
 import { CategoryId, DemoReview, Product, ProductColor } from '../types/shop';
 
 export const STUDIO_IMAGES = {
-  hero: '/src/assets/images/hero_workshop_objects_1796647483204.jpg',
-  workshop: '/src/assets/images/workshop_studio_process_1796647483929.jpg',
-  dualsense: '/src/assets/images/product_dualsense_stand_1796647483984.jpg',
-  organizer: '/src/assets/images/product_desk_organizer_1796647484797.jpg',
-  vase: '/src/assets/images/product_sculptural_vase_1796647484802.jpg',
-  figurine: '/src/assets/images/product_custom_figurine_1796647484720.jpg',
+  hero: heroImage,
+  workshop: workshopImage,
+  dualsense: dualsenseImage,
+  organizer: organizerImage,
+  vase: vaseImage,
+  figurine: figurineImage,
 } as const;
 
 export const FILAMENT_COLORS: Record<string, ProductColor> = {
